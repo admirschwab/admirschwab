@@ -1,14 +1,118 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Admir
-==============================================================================================================================
+<div align="center">
 
-* 🌍  I'm based in Friedrichshafen
-* 🚀  I'm currently working on [Nexo](https://github.com/admirschwab/nexo)
-* 🧠  I'm currently learning Rust
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff41&height=180&section=header&text=admirschwab&fontSize=60&fontColor=00ff41&fontAlignY=38&desc=root%40admirschwab%3A~%23&descSize=20&descColor=c9d1d9&descAlignY=62" alt="header" />
 
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored-dark.svg" alt="Rust" title="Rust" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" /></a><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" alt="Raspberry Pi" title="Raspberry Pi" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a>
-</p>
+<a href="https://admirschwab.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=00FF41&background=0D111700&center=true&vCenter=true&width=700&lines=admir%40dev%3A~%24+whoami;IT+Systems+Administrator" alt="Typing SVG" />
+</a>
 
-### Socials
+</div>
 
-<p align="left"> <a href="https://www.github.com/admirschwab" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
+```console
+Booting admirschwab.dev ...
+[  OK  ] Started Sysadmin Daemon
+[  OK  ] Started Hobby Coder
+
+Welcome to admirschwab OS 1.0 LTS (GNU/Linux, Windows & macOS compatible)
+
+admir@dev:~$ _
+```
+
+---
+
+### `admir@dev:~$ neofetch`
+
+```console
+       .-"""-.          admir@github
+      / .===. \         ---------------------
+      \/ 6 6 \/         OS ........ Linux, Windows, macOS
+      ( \___/ )         Job ....... IT Systems Administrator
+   ___ooo__V__ooo___    Hobby ..... Coding, Arduino, Security
+  /                 \   Web ....... admirschwab.dev
+ |  ROOT ACCESS: ON  |
+  \_________________/ 
+                        
+```
+
+---
+
+### `admir@dev:~$ ls -la ~/projects`
+
+```console
+total 2
+drwxr-xr-x  admir  admir   4096  .
+drwxr-xr-x  admir  admir   4096  ..
+drwxr-xr-x  admir  admir   4096  nexo          # Secure messenger
+drwxr-xr-x  admir  admir   4096  nexo-server   # Server backend for Nexo
+```
+
+```console
+admir@dev:~$ cd projects/nexo
+admir@dev:~/projects/nexo$ cat README
+```
+
+> 🔐 **[nexo](https://github.com/admirschwab/nexo)** – A secure messenger. Privacy first.
+
+```console
+admir@dev:~/projects/nexo$ cd ../nexo-server
+admir@dev:~/projects/nexo-server$ cat README
+```
+
+> 🖥️ **[nexo-server](https://github.com/admirschwab/nexo-server)** – The server for Nexo.
+
+---
+
+### `admir@dev:~$ cat ~/.config/tech_stack.conf`
+
+```ini
+[languages]
+rust       = true
+php        = true
+java       = true
+javascript = true
+python     = true
+html_css   = true
+
+[backend]
+nodejs     = true
+mysql      = true
+
+[hardware]
+arduino    = true
+
+[os]
+linux      = true
+windows    = true
+macos      = true
+```
+
+<img src="https://skillicons.dev/icons?i=rust,php,java,js,python,html,css,nodejs,mysql,arduino,linux,windows,apple&theme=dark" alt="tech stack" />
+
+---
+
+### `admir@dev:~$ ./contact.sh`
+
+```console
+admir@dev:~$ ./contact.sh
+Connecting to admirschwab.dev ... connected.
+Encryption: enabled. Logs: none.
+```
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/%24_open-admirschwab.dev-0d1117?style=for-the-badge&logo=gnubash&logoColor=00ff41&labelColor=0d1117&color=00ff41)](https://admirschwab.dev)
+[![GitHub](https://img.shields.io/badge/%24_git_clone-admirschwab-0d1117?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=0d1117&color=00ff41)](https://github.com/admirschwab)
+
+</div>
+
+```console
+admir@dev:~$ exit
+logout
+Connection to admirschwab.dev closed.
+```
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=admirschwab&label=Sessions&color=00ff41&style=flat-square&labelColor=0d1117" alt="views" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff41&height=100&section=footer" alt="footer" />
